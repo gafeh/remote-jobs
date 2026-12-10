@@ -1,35 +1,197 @@
 {
- "generated_at": "2026-12-09T18:43:22.752374+00:00",
+ "generated_at": "2026-12-10T20:38:08.149649+00:00",
  "stats": {
-  "Remotive": 13,
+  "Remotive": 14,
   "RemoteOK": 100,
-  "WeWorkRemotely": 456,
+  "WeWorkRemotely": 467,
   "Himalayas": 300,
   "Jobicy": 100,
-  "WorkingNomads": 23,
-  "HN Who's Hiring": 385,
+  "WorkingNomads": 41,
+  "HN Who's Hiring": 396,
   "Arbeitnow": 1500,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
-  "greenhouse:wikimedia": 13,
+  "greenhouse:wikimedia": 14,
   "greenhouse:sourcegraph91": 9,
   "greenhouse:netlify": 5,
-  "greenhouse:mozilla": 132,
-  "greenhouse:gitlab": 236,
-  "greenhouse:consensys": 11,
-  "greenhouse:okx": 403,
-  "greenhouse:elastic": 354,
+  "greenhouse:mozilla": 135,
+  "greenhouse:gitlab": 233,
+  "greenhouse:consensys": 10,
+  "greenhouse:okx": 404,
+  "greenhouse:elastic": 338,
   "greenhouse:labelbox": 14,
-  "ashby:supabase": 79,
+  "ashby:supabase": 80,
   "ashby:posthog": 11,
   "ashby:railway": 7,
-  "ashby:oyster": 15,
+  "ashby:oyster": 16,
   "ashby:zapier": 6,
   "ashby:clerk": 2,
-  "ashby:braintrust": 37
+  "ashby:braintrust": 38
  },
- "rejected_count": 3691,
+ "rejected_count": 3736,
  "jobs": [
+  {
+   "id": "himalayas-https://himalayas.app/companies/hyre/jobs/ai-automation-engineer",
+   "title": "AI Automation Engineer",
+   "company": "Hyre",
+   "location": "Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
+   "url": "https://himalayas.app/companies/hyre/jobs/ai-automation-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10T16:45:45+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 67,
+   "h_score": 67,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM",
+    "AWS",
+    "Agents",
+    "Full stack",
+    "React"
+   ],
+   "penalties": [
+    "US hours overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/hivex/jobs/full-stack-developer-angular-django-1050171861",
+   "title": "Full-Stack Developer (Angular/Django)",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/full-stack-developer-angular-django-1050171861?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10T16:42:54+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 66,
+   "h_score": 66,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Django",
+    "Full stack"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "wn-https://www.workingnomads.com/job/go/2087194/",
+   "title": "Senior C++ Developer",
+   "company": "lemon.io",
+   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
+   "url": "https://www.workingnomads.com/job/go/2087194/",
+   "source": "WorkingNomads",
+   "posted": "2026-12-10T07:59:28-05:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 64,
+   "h_score": 64,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Node.js",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Full stack",
+    "Docker",
+    "React"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "hn-50836431",
+   "title": "Founding Engineer (Full-stack)",
+   "company": "Pango.ai (YC S26)",
+   "location": "Hybrid",
+   "url": "https://news.ycombinator.com/item?id=50836431",
+   "source": "HN Who's Hiring",
+   "posted": "2026-12-10T10:57:18+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 62,
+   "h_score": 62,
+   "skills_hit": [
+    "Backend",
+    "LLM",
+    "Agents",
+    "Full stack",
+    "Queues"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "wn-https://www.workingnomads.com/job/go/2087124/",
+   "title": "Senior DevOps Engineer",
+   "company": "lemon.io",
+   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
+   "url": "https://www.workingnomads.com/job/go/2087124/",
+   "source": "WorkingNomads",
+   "posted": "2026-12-10T07:58:34-05:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 58,
+   "h_score": 58,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Node.js",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Full stack",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "React"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-ai-scientist-safety-paris-london-123542",
+   "title": "AI Scientist, Safety - Paris/London",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-safety-paris-london-123542",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T03:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 58,
+   "h_score": 58,
+   "skills_hit": [
+    "Python",
+    "Evals",
+    "Agents",
+    "Full stack"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences",
    "title": "Software Engineer - AI Experiences",
@@ -41,8 +203,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 68,
-   "h_score": 68,
+   "score": 58,
+   "h_score": 58,
    "skills_hit": [
     "TypeScript",
     "Backend",
@@ -53,38 +215,7 @@
    ],
    "penalties": [],
    "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "jobicy-168136",
-   "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
-   "company": "SavvyMoney",
-   "location": "EMEA, Europe",
-   "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
-   "source": "Jobicy",
-   "posted": "2026-12-09T04:09:48+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 67,
-   "h_score": 67,
-   "skills_hit": [
-    "Python",
-    "Backend",
-    "LLM",
-    "AWS",
-    "RAG",
-    "Evals",
-    "Agents",
-    "pgvector",
-    "Terraform"
-   ],
-   "penalties": [
-    "senior title",
-    "US hours overlap"
-   ],
-   "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hn-50818380",
@@ -97,8 +228,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 66,
-   "h_score": 66,
+   "score": 56,
+   "h_score": 56,
    "skills_hit": [
     "TypeScript",
     "Node.js",
@@ -114,6 +245,35 @@
     "senior title"
    ],
    "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
+   "title": "Sr. AI Engineer",
+   "company": "6sense",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-10T18:33:40+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 54,
+   "h_score": 54,
+   "skills_hit": [
+    "Python",
+    "LLM",
+    "AWS",
+    "Evals",
+    "Agents",
+    "Payments",
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
    "is_new": true
   },
   {
@@ -127,8 +287,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 64,
-   "h_score": 64,
+   "score": 54,
+   "h_score": 54,
    "skills_hit": [
     "Python",
     "TypeScript",
@@ -139,34 +299,6 @@
     "React"
    ],
    "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
-   "title": "Senior Software Engineer - AI Experiences",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-07T18:32:12+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 56,
-   "h_score": 56,
-   "skills_hit": [
-    "TypeScript",
-    "Backend",
-    "LLM",
-    "Evals",
-    "Agents",
-    "Payments",
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title"
-   ],
    "llm": null,
    "is_new": false
   },
@@ -233,84 +365,61 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
-   "title": "Software Engineer - Product",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T18:32:26+00:00",
+   "id": "wn-https://www.workingnomads.com/job/go/2087212/",
+   "title": "Senior Vue Developer",
+   "company": "lemon.io",
+   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
+   "url": "https://www.workingnomads.com/job/go/2087212/",
+   "source": "WorkingNomads",
+   "posted": "2026-12-10T08:12:10-05:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 48,
    "h_score": 48,
    "skills_hit": [
+    "Python",
     "TypeScript",
+    "Node.js",
     "Backend",
+    "LLM",
     "Full stack",
     "React"
    ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote",
-   "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
-   "company": "Grafana Labs",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:03:54+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 48,
-   "h_score": 48,
-   "skills_hit": [
-    "Backend",
-    "AWS",
-    "Agents",
-    "Queues"
-   ],
    "penalties": [
-    "senior title"
+    "senior title",
+    "asks 5+ yrs"
    ],
    "llm": null,
    "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
-   "title": "AI Senior Forward Deployed Engineer",
-   "company": "Tebra",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
+   "title": "Senior Software Engineer - AI Experiences",
+   "company": "Mercury",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:01:33+00:00",
+   "posted": "2026-12-07T18:32:12+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 46,
    "h_score": 46,
    "skills_hit": [
-    "Python",
     "TypeScript",
-    "Node.js",
+    "Backend",
     "LLM",
-    "RAG",
     "Evals",
     "Agents",
-    "Full stack",
-    "Express",
-    "REST"
+    "Payments",
+    "Full stack"
    ],
    "penalties": [
-    "senior title",
-    "asks 7+ yrs"
+    "senior title"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hn-50759755",
@@ -334,34 +443,6 @@
     "Terraform"
    ],
    "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer",
-   "title": "Senior Machine Learning Engineer",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-07T18:33:12+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 42,
-   "h_score": 42,
-   "skills_hit": [
-    "Python",
-    "LLM",
-    "RAG",
-    "Evals",
-    "Agents",
-    "Full stack",
-    "Redis"
-   ],
-   "penalties": [
-    "senior title"
-   ],
    "llm": null,
    "is_new": false
   },
@@ -393,37 +474,52 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico",
-   "title": "Senior Software Engineer (Mexico)",
-   "company": "Sezzle",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
+   "title": "Software Engineer - Product",
+   "company": "Mercury",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:02:22+00:00",
+   "posted": "2026-12-09T18:32:26+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 40,
-   "h_score": 40,
+   "score": 38,
+   "h_score": 38,
    "skills_hit": [
-    "Python",
     "TypeScript",
-    "PostgreSQL",
     "Backend",
-    "LLM",
-    "AWS",
-    "Payments",
     "Full stack",
-    "REST",
-    "Kubernetes",
     "React"
    ],
+   "penalties": [],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote",
+   "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
+   "company": "Grafana Labs",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T06:03:54+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 38,
+   "h_score": 38,
+   "skills_hit": [
+    "Backend",
+    "AWS",
+    "Agents",
+    "Queues"
+   ],
    "penalties": [
-    "senior title",
-    "asks 8+ yrs"
+    "senior title"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote",
@@ -448,88 +544,61 @@
     "senior title"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "gh-sourcegraph91-6280042004",
-   "title": "Site Reliability Engineer [IC3]",
-   "company": "sourcegraph91",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6280042004",
-   "source": "Greenhouse:sourcegraph91",
-   "posted": "2026-12-07T09:26:47-05:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
+   "title": "AI Senior Forward Deployed Engineer",
+   "company": "Tebra",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T06:01:33+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 36,
    "h_score": 36,
    "skills_hit": [
-    "AWS",
-    "Agents",
-    "Payments",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability",
-   "title": "Senior Software Developer, Interoperability",
-   "company": "Clover Health",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:03:33+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 34,
-   "h_score": 34,
-   "skills_hit": [
     "Python",
-    "PostgreSQL",
-    "AWS",
+    "TypeScript",
+    "Node.js",
+    "LLM",
+    "RAG",
+    "Evals",
+    "Agents",
     "Full stack",
+    "Express",
     "REST"
    ],
    "penalties": [
     "senior title",
-    "asks 5+ yrs"
+    "asks 7+ yrs"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering",
-   "title": "Senior Backend Engineer, Compliance Engineering",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-03T18:33:22+00:00",
+   "id": "himalayas-https://himalayas.app/companies/mercor/jobs/ai-interaction-specialist-evaluator",
+   "title": "AI Interaction Specialist - Evaluator",
+   "company": "Mercor",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "url": "https://himalayas.app/companies/mercor/jobs/ai-interaction-specialist-evaluator?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10T16:52:08+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 34,
    "h_score": 34,
    "skills_hit": [
-    "Python",
-    "PostgreSQL",
-    "Backend",
-    "GraphQL",
-    "AWS",
-    "Docker",
-    "Kubernetes",
-    "Redis"
+    "Payments"
    ],
    "penalties": [
-    "senior title",
-    "asks 5+ yrs"
+    "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
@@ -617,16 +686,44 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/zenzero-solutions-ltd/jobs/ai-solution-consultant",
-   "title": "AI Solution Consultant",
-   "company": "Zenzero Solutions Ltd",
-   "location": "South Africa",
-   "url": "https://himalayas.app/companies/zenzero-solutions-ltd/jobs/ai-solution-consultant?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-09T16:57:59+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer",
+   "title": "Senior Machine Learning Engineer",
+   "company": "Reddit",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-07T18:33:12+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
+   "score": 32,
+   "h_score": 32,
+   "skills_hit": [
+    "Python",
+    "LLM",
+    "RAG",
+    "Evals",
+    "Agents",
+    "Full stack",
+    "Redis"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "arbeitnow-remote-ai-native-account-executive-compute-457685",
+   "title": "AI Native Account Executive, Compute",
+   "company": "Fal Ai",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/fal-ai/remote-ai-native-account-executive-compute-457685",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T06:40:14+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
    "score": 30,
    "h_score": 30,
    "skills_hit": [],
@@ -637,27 +734,37 @@
    "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer",
-   "title": "Product Growth Engineer",
-   "company": "Tailscale",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico",
+   "title": "Senior Software Engineer (Mexico)",
+   "company": "Sezzle",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:01:20+00:00",
+   "posted": "2026-12-09T06:02:22+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 30,
    "h_score": 30,
    "skills_hit": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
     "Backend",
-    "Full stack"
+    "LLM",
+    "AWS",
+    "Payments",
+    "Full stack",
+    "REST",
+    "Kubernetes",
+    "React"
    ],
    "penalties": [
-    "weak skill overlap"
+    "senior title",
+    "asks 8+ yrs"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia",
@@ -726,70 +833,27 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil",
-   "title": "Senior Software Engineer (Brazil)",
-   "company": "Sezzle",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-07T18:34:27+00:00",
+   "id": "himalayas-https://himalayas.app/companies/hivex/jobs/middle-react-developer-6818943107",
+   "title": "Middle React Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/middle-react-developer-6818943107?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10T16:42:50+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 30,
-   "h_score": 30,
+   "score": 28,
+   "h_score": 28,
    "skills_hit": [
-    "Python",
     "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "LLM",
-    "AWS",
-    "Payments",
-    "Full stack",
-    "REST",
-    "Kubernetes",
     "React"
    ],
    "penalties": [
-    "senior title",
-    "asks 8+ yrs"
+    "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina",
-   "title": "Senior Software Engineer (Argentina)",
-   "company": "Sezzle",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-07T18:34:22+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 30,
-   "h_score": 30,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "LLM",
-    "AWS",
-    "Payments",
-    "Full stack",
-    "REST",
-    "Kubernetes",
-    "React"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 8+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre",
@@ -864,39 +928,6 @@
     "Full stack"
    ],
    "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
-   "title": "Senior Database Reliability Engineer",
-   "company": "Sezzle",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-03T06:02:48+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 28,
-   "h_score": 28,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "LLM",
-    "AWS",
-    "Payments",
-    "Kubernetes",
-    "Terraform",
-    "React",
-    "Queues"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 6+ yrs"
-   ],
    "llm": null,
    "is_new": false
   },
@@ -976,29 +1007,29 @@
     "asks 5+ yrs"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
-   "title": "Senior+ Software Engineer, Legal Tech",
-   "company": "Anthropic",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-07T18:31:35+00:00",
+   "id": "gh-sourcegraph91-6280042004",
+   "title": "Site Reliability Engineer [IC3]",
+   "company": "sourcegraph91",
+   "location": "Remote",
+   "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6280042004",
+   "source": "Greenhouse:sourcegraph91",
+   "posted": "2026-12-07T09:26:47-05:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 26,
    "h_score": 26,
    "skills_hit": [
-    "LLM",
     "AWS",
-    "Full stack"
+    "Agents",
+    "Payments",
+    "Kubernetes",
+    "Terraform"
    ],
-   "penalties": [
-    "senior title"
-   ],
+   "penalties": [],
    "llm": null,
    "is_new": false
   },
@@ -1026,116 +1057,58 @@
    "is_new": false
   },
   {
-   "id": "ashby-supabase-e1880633-5d58-4f38-833e-1bdef24d0bf9",
-   "title": "Platform Engineer - Database",
-   "company": "supabase",
-   "location": "Remote, EMEA",
-   "url": "https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9",
-   "source": "Ashby:supabase",
-   "posted": "2026-11-26T11:36:59.919000+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability",
+   "title": "Senior Software Developer, Interoperability",
+   "company": "Clover Health",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T06:03:33+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 26,
-   "h_score": 26,
+   "score": 24,
+   "h_score": 24,
    "skills_hit": [
+    "Python",
     "PostgreSQL",
     "AWS",
     "Full stack",
-    "Terraform"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
-   "title": "Security Software Engineer",
-   "company": "Tailscale",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T18:31:26+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "Full stack"
+    "REST"
    ],
    "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer",
-   "title": "Manufacturing Engineer",
-   "company": "Anthropic",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:01:39+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "Full stack"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "gh-consensys-8374566",
-   "title": "Senior Software Engineer: Assets",
-   "company": "consensys",
-   "location": "United States - Remote, EMEA - Remote",
-   "url": "https://job-boards.greenhouse.io/consensys/jobs/8374566",
-   "source": "Greenhouse:consensys",
-   "posted": "2026-12-08T13:40:19-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "TypeScript",
-    "Agents",
-    "React"
-   ],
-   "penalties": [
-    "senior title"
+    "senior title",
+    "asks 5+ yrs"
    ],
    "llm": null,
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
-   "title": "Senior Full-Stack Engineer",
-   "company": "Mercury",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering",
+   "title": "Senior Backend Engineer, Compliance Engineering",
+   "company": "Reddit",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-03T18:32:06+00:00",
+   "posted": "2026-12-03T18:33:22+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 24,
    "h_score": 24,
    "skills_hit": [
-    "TypeScript",
-    "Full stack",
-    "React"
+    "Python",
+    "PostgreSQL",
+    "Backend",
+    "GraphQL",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Redis"
    ],
    "penalties": [
-    "senior title"
+    "senior title",
+    "asks 5+ yrs"
    ],
    "llm": null,
    "is_new": false
@@ -1175,13 +1148,39 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer-8521620955",
-   "title": "Robotics Engineer",
-   "company": "Xeratech Robotics",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
+   "title": "Senior Backend Product Software Engineer",
+   "company": "Dropbox",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-10T18:32:28+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [
+    "Python",
+    "Backend",
+    "Full stack",
+    "React"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 9+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849",
+   "title": "Flutter Developer",
+   "company": "Hivex",
    "location": "Worldwide",
-   "url": "https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer-8521620955?utm_source=api",
+   "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-09T16:57:53+00:00",
+   "posted": "2026-12-10T16:46:46+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
@@ -1195,13 +1194,13 @@
    "is_new": true
   },
   {
-   "id": "arbeitnow-flight-software-engineer-reading-251633",
-   "title": "Flight Software Engineer",
-   "company": "Neworbit",
-   "location": "Reading, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/flight-software-engineer-reading-251633",
+   "id": "arbeitnow-avionics-system-engineer-flight-computer-system-munich-201869",
+   "title": "Avionics System Engineer (Flight Computer System)",
+   "company": "The Exploration Company",
+   "location": "Munich, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/avionics-system-engineer-flight-computer-system-munich-201869",
    "source": "Arbeitnow",
-   "posted": "2026-12-09T06:40:09+00:00",
+   "posted": "2026-12-10T06:40:15+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
@@ -1215,13 +1214,13 @@
    "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer",
+   "title": "Product Growth Engineer",
+   "company": "Tailscale",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-03T06:03:55+00:00",
+   "posted": "2026-12-09T06:01:20+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
@@ -1233,6 +1232,129 @@
    ],
    "penalties": [
     "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil",
+   "title": "Senior Software Engineer (Brazil)",
+   "company": "Sezzle",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-07T18:34:27+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Payments",
+    "Full stack",
+    "REST",
+    "Kubernetes",
+    "React"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 8+ yrs"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina",
+   "title": "Senior Software Engineer (Argentina)",
+   "company": "Sezzle",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-07T18:34:22+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Payments",
+    "Full stack",
+    "REST",
+    "Kubernetes",
+    "React"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 8+ yrs"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/hivex/jobs/java-developer-3565059066",
+   "title": "Java developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/java-developer-3565059066?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10T16:42:55+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 18,
+   "h_score": 18,
+   "skills_hit": [
+    "Backend",
+    "REST"
+   ],
+   "penalties": [
+    "asks 5+ yrs",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
+   "title": "Senior Database Reliability Engineer",
+   "company": "Sezzle",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-03T06:02:48+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 18,
+   "h_score": 18,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Payments",
+    "Kubernetes",
+    "Terraform",
+    "React",
+    "Queues"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 6+ yrs"
    ],
    "llm": null,
    "is_new": false
@@ -1265,30 +1387,6 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform",
-   "title": "Senior Machine Learning Systems Engineer, ML Platform",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T06:03:54+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 16,
-   "h_score": 16,
-   "skills_hit": [
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments",
    "title": "Senior Software Engineer - Investments",
    "company": "Mercury",
@@ -1309,6 +1407,30 @@
    "penalties": [
     "senior title",
     "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
+   "title": "Senior+ Software Engineer, Legal Tech",
+   "company": "Anthropic",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-07T18:31:35+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 16,
+   "h_score": 16,
+   "skills_hit": [
+    "LLM",
+    "AWS",
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title"
    ],
    "llm": null,
    "is_new": false
@@ -1361,6 +1483,75 @@
    "is_new": false
   },
   {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/instacart-applied-ai-lead",
+   "title": "Applied AI Lead",
+   "company": "Instacart",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-applied-ai-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-10T18:32:35+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "Evals",
+    "Agents",
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 7+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
+   "title": "Security Software Engineer",
+   "company": "Tailscale",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T18:31:26+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "Full stack"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer",
+   "title": "Manufacturing Engineer",
+   "company": "Anthropic",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T06:01:39+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "Full stack"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
    "title": "Sr Software Engineer, EPD Ads",
    "company": "Pinterest",
@@ -1375,6 +1566,30 @@
    "h_score": 14,
    "skills_hit": [
     "Backend",
+    "Full stack",
+    "React"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+   "title": "Senior Full-Stack Engineer",
+   "company": "Mercury",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-03T18:32:06+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "TypeScript",
     "Full stack",
     "React"
    ],
@@ -1407,6 +1622,27 @@
    "is_new": false
   },
   {
+   "id": "arbeitnow-senior-quality-engineer-amsterdam-497868",
+   "title": "Senior Quality Engineer",
+   "company": "SKYTREE",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/skytree/senior-quality-engineer-amsterdam-497868",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T15:31:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 12,
+   "h_score": 12,
+   "skills_hit": [],
+   "penalties": [
+    "senior title",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury",
    "title": "Senior Software Engineer - Treasury",
    "company": "Mercury",
@@ -1428,7 +1664,7 @@
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads",
@@ -1449,33 +1685,6 @@
     "React"
    ],
    "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
-   "title": "Senior Software Engineer (Java)- US Remote",
-   "company": "ZoomInfo Technologies LLC",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-11-26T06:02:29+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 12,
-   "h_score": 12,
-   "skills_hit": [
-    "Backend",
-    "AWS",
-    "Full stack",
-    "REST",
-    "Docker",
-    "Kubernetes"
-   ],
-   "penalties": [
-    "senior title"
-   ],
    "llm": null,
    "is_new": false
   },
@@ -1504,47 +1713,20 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
-   "title": "Senior Infrastructure Engineer",
-   "company": "Mercury",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-03T18:32:18+00:00",
+   "posted": "2026-12-03T06:03:55+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 8,
-   "h_score": 8,
+   "score": 10,
+   "h_score": 10,
    "skills_hit": [
-    "AWS",
-    "Agents",
-    "Full stack",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago",
-   "title": "Integration Engineer (Chicago)",
-   "company": "Stripe",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-03T06:03:06+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 8,
-   "h_score": 8,
-   "skills_hit": [
-    "Payments",
+    "Backend",
     "Full stack"
    ],
    "penalties": [
@@ -1579,22 +1761,24 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-hil-engineer-huracan-rocket-engine-bordeaux-61372",
-   "title": "HIL Engineer \u2014 Huracan Rocket Engine",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/hil-engineer-huracan-rocket-engine-bordeaux-61372",
-   "source": "Arbeitnow",
-   "posted": "2026-12-06T18:40:24+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform",
+   "title": "Senior Machine Learning Systems Engineer, ML Platform",
+   "company": "Reddit",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-09T06:03:54+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
+   "path": "remote",
+   "visa": null,
    "score": 6,
    "h_score": 6,
    "skills_hit": [
-    "Python"
+    "Full stack"
    ],
    "penalties": [
+    "senior title",
+    "asks 5+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
@@ -1650,6 +1834,30 @@
    "penalties": [
     "senior title",
     "asks 6+ yrs"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
+   "title": "Senior Software Engineer",
+   "company": "Doximity",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-03T06:02:28+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": "no",
+   "score": 6,
+   "h_score": 6,
+   "skills_hit": [
+    "TypeScript",
+    "GraphQL",
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title"
    ],
    "llm": null,
    "is_new": false
@@ -1717,30 +1925,6 @@
     "Full stack"
    ],
    "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-senior-software-system-engineer-munich-61822",
-   "title": "Senior Software System Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-software-system-engineer-munich-61822",
-   "source": "Arbeitnow",
-   "posted": "2026-12-08T12:40:21+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 7+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
@@ -1817,26 +2001,6 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-propulsion-engineer-components-bordeaux-420192",
-   "title": "Propulsion Engineer - Components",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/propulsion-engineer-components-bordeaux-420192",
-   "source": "Arbeitnow",
-   "posted": "2026-12-06T18:40:24+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-sr-devops-engineer",
    "title": "Sr DevOps Engineer",
    "company": "BeyondTrust",
@@ -1861,26 +2025,28 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
-   "title": "Senior Value Engineer",
-   "company": "Celonis",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
+   "title": "Senior Infrastructure Engineer",
+   "company": "Mercury",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "WeWorkRemotely",
-   "posted": "2026-12-03T18:32:50+00:00",
+   "posted": "2026-12-03T18:32:18+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 0,
    "h_score": 0,
    "skills_hit": [
+    "AWS",
     "Agents",
-    "Full stack"
+    "Full stack",
+    "Kubernetes",
+    "Terraform"
    ],
    "penalties": [
     "senior title",
-    "asks 5+ yrs",
-    "weak skill overlap"
+    "asks 5+ yrs"
    ],
    "llm": null,
    "is_new": false
@@ -1899,6 +2065,29 @@
    "score": 0,
    "h_score": 0,
    "skills_hit": [],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago",
+   "title": "Integration Engineer (Chicago)",
+   "company": "Stripe",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-03T06:03:06+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 0,
+   "h_score": 0,
+   "skills_hit": [
+    "Payments",
+    "Full stack"
+   ],
    "penalties": [
     "weak skill overlap"
    ],
@@ -2112,83 +2301,6 @@
    ],
    "penalties": [
     "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "gh-canonical-5517891",
-   "title": "Senior Site Reliability / Gitops Engineer",
-   "company": "canonical",
-   "location": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/5517891",
-   "source": "Greenhouse:canonical",
-   "posted": "2026-11-26T10:33:57-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python",
-    "Kubernetes"
-   ],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai",
-   "title": "Senior Software Engineer, Product/AI",
-   "company": "Customer.io",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-11-26T06:02:04+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "TypeScript",
-    "Backend",
-    "Agents",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 7+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "ashby-supabase-da282b12-4c4a-4eb1-b983-58543ed58ec5",
-   "title": "Engineering Productivity Engineer",
-   "company": "supabase",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
-   "source": "Ashby:supabase",
-   "posted": "2026-11-25T22:06:23.726000+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "Docker"
-   ],
-   "penalties": [
-    "asks 7+ yrs"
    ],
    "llm": null,
    "is_new": false
