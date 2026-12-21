@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-20T10:37:03.902267+00:00",
+ "generated_at": "2026-12-21T12:41:23.362279+00:00",
  "stats": {
-  "Remotive": 14,
+  "Remotive": 13,
   "RemoteOK": 99,
-  "WeWorkRemotely": 408,
+  "WeWorkRemotely": 391,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 38,
   "HN Who's Hiring": 407,
   "Arbeitnow": 1500,
-  "greenhouse:canonical": 320,
+  "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 14,
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 2,
   "greenhouse:mozilla": 152,
-  "greenhouse:gitlab": 228,
+  "greenhouse:gitlab": 231,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 412,
-  "greenhouse:elastic": 323,
+  "greenhouse:okx": 419,
+  "greenhouse:elastic": 322,
   "greenhouse:labelbox": 14,
   "ashby:supabase": 83,
-  "ashby:posthog": 6,
+  "ashby:posthog": 5,
   "ashby:railway": 7,
-  "ashby:oyster": 16,
+  "ashby:oyster": 15,
   "ashby:zapier": 2,
   "ashby:clerk": 1,
   "ashby:braintrust": 40
  },
- "rejected_count": 3695,
+ "rejected_count": 3696,
  "jobs": [
   {
    "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
@@ -41,8 +41,8 @@
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 70,
-   "h_score": 70,
+   "score": 60,
+   "h_score": 60,
    "skills_hit": [
     "Python",
     "PostgreSQL",
@@ -54,55 +54,35 @@
    ],
    "penalties": [],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/birda/jobs/product-engineer",
-   "title": "Product Engineer",
-   "company": "Birda",
-   "location": "Albania, Algeria, Andorra, Angola, Austria, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, British Indian Ocean Territory, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, Gabon, Gambia, Germany, Ghana, Gibraltar, Greece, Guernsey, Guinea, Guinea-Bissau, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kenya, Kosovo, Latvia, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Poland, Portugal, Romania, Rwanda, R\u00e9union, Saint Helena, Ascension and Tristan da Cunha, San Marino, Sao Tome and Principe, Senegal, Serbia, Seychelles, Sierra Leone, Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Tanzania, Togo, Tunisia, Uganda, Ukraine, United Kingdom, Western Sahara, Zambia, Zimbabwe, \u00c5land Islands",
-   "url": "https://himalayas.app/companies/birda/jobs/product-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20T07:25:36+00:00",
+   "id": "arbeitnow-ai-systems-engineer-bracknell-252863",
+   "title": "AI Systems Engineer",
+   "company": "Menlosecurity",
+   "location": "EMEA - U.K.",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20T09:40:13+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 58,
    "h_score": 58,
    "skills_hit": [
-    "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "GraphQL",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-founding-engineer-england-473940",
-   "title": "Founding Engineer",
-   "company": "True Talent Solutions Partners",
-   "location": "England",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20T03:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 56,
-   "h_score": 56,
-   "skills_hit": [
     "Python",
     "Backend",
+    "LLM",
     "AWS",
+    "Evals",
     "Agents",
-    "Full stack",
-    "React"
+    "Payments",
+    "Kubernetes",
+    "Terraform"
    ],
-   "penalties": [],
+   "penalties": [
+    "asks 5+ yrs"
+   ],
    "llm": null,
    "is_new": true
   },
@@ -135,31 +115,30 @@
     "asks 5+ yrs"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "ashby-oyster-34e9f726-4461-4ef7-9724-a0aba8c72a76",
-   "title": "Senior AI Solutions Engineer",
-   "company": "oyster",
-   "location": "EMEA",
-   "url": "https://jobs.ashbyhq.com/oyster/34e9f726-4461-4ef7-9724-a0aba8c72a76",
-   "source": "Ashby:oyster",
-   "posted": "2026-12-17T13:30:38.229000+00:00",
+   "id": "arbeitnow-founding-engineer-england-473940",
+   "title": "Founding Engineer",
+   "company": "True Talent Solutions Partners",
+   "location": "England",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20T03:40:14+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 46,
    "h_score": 46,
    "skills_hit": [
     "Python",
-    "LLM",
-    "RAG",
-    "Evals",
-    "Agents"
+    "Backend",
+    "AWS",
+    "Agents",
+    "Full stack",
+    "React"
    ],
-   "penalties": [
-    "senior title"
-   ],
+   "penalties": [],
    "llm": null,
    "is_new": false
   },
@@ -321,6 +300,36 @@
    "penalties": [],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-senior-engineer-ii-chromium-emea-distributed-uk-318671",
+   "title": "Senior Engineer II, Chromium",
+   "company": "Menlosecurity",
+   "location": "EMEA - Distributed (UK)",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-engineer-ii-chromium-emea-distributed-uk-318671",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20T09:40:13+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 36,
+   "h_score": 36,
+   "skills_hit": [
+    "Python",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Agents",
+    "Payments",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1",
@@ -635,36 +644,6 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
-   "title": "Senior Software Engineer, Agentic Ads Experience",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-13T18:31:14+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 26,
-   "h_score": 26,
-   "skills_hit": [
-    "Python",
-    "LLM",
-    "RAG",
-    "Evals",
-    "Agents",
-    "Payments",
-    "Full stack",
-    "Queues"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
    "title": "Sr. AI Engineer",
    "company": "6sense",
@@ -915,6 +894,36 @@
    ],
    "penalties": [
     "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
+   "title": "Senior Software Engineer, Agentic Ads Experience",
+   "company": "Reddit",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-13T18:31:14+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 16,
+   "h_score": 16,
+   "skills_hit": [
+    "Python",
+    "LLM",
+    "RAG",
+    "Evals",
+    "Agents",
+    "Payments",
+    "Full stack",
+    "Queues"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
    ],
    "llm": null,
    "is_new": false
@@ -1383,32 +1392,6 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
-   "title": "Senior Forward Deployed Engineer (Sr FDE)",
-   "company": "Databricks",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-13T18:30:48+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 2,
-   "h_score": 2,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Evals",
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 6+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "arbeitnow-cad-design-engineer-munich-314704",
    "title": "CAD Design Engineer",
    "company": "The Exploration Company",
@@ -1425,6 +1408,32 @@
    "penalties": [
     "asks 5+ yrs",
     "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
+   "title": "Senior Forward Deployed Engineer (Sr FDE)",
+   "company": "Databricks",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-13T18:30:48+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 0,
+   "h_score": 0,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Evals",
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 6+ yrs"
    ],
    "llm": null,
    "is_new": false
@@ -1694,27 +1703,6 @@
    ],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "remotive-2091045",
-   "title": "Tier III Service Desk Engineer",
-   "company": "Unio Digital",
-   "location": "Worldwide",
-   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-   "source": "Remotive",
-   "posted": "2026-12-07T01:10:52+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [],
-   "penalties": [
-    "asks 6+ yrs",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "hn-50746669",
