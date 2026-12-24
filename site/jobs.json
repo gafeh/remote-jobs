@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-23T12:01:00.690553+00:00",
+ "generated_at": "2026-12-24T12:10:27.873381+00:00",
  "stats": {
   "Remotive": 12,
   "RemoteOK": 100,
-  "WeWorkRemotely": 354,
+  "WeWorkRemotely": 346,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 37,
-  "HN Who's Hiring": 406,
+  "HN Who's Hiring": 405,
   "Arbeitnow": 1500,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
-  "greenhouse:sourcegraph91": 7,
+  "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 2,
   "greenhouse:mozilla": 129,
-  "greenhouse:gitlab": 233,
+  "greenhouse:gitlab": 245,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 421,
-  "greenhouse:elastic": 319,
+  "greenhouse:okx": 423,
+  "greenhouse:elastic": 316,
   "greenhouse:labelbox": 14,
-  "ashby:supabase": 80,
+  "ashby:supabase": 78,
   "ashby:posthog": 6,
   "ashby:railway": 7,
   "ashby:oyster": 15,
@@ -28,112 +28,8 @@
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3678,
+ "rejected_count": 3690,
  "jobs": [
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/node-js-engineer",
-   "title": "Node.js Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:53:47+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 74,
-   "h_score": 74,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Backend",
-    "Full stack",
-    "Docker",
-    "Redis",
-    "Queues"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/ai-software-engineer",
-   "title": "AI Software Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/ai-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:53:22+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 74,
-   "h_score": 74,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-backend-developer",
-   "title": "Junior Backend Developer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-backend-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:51:45+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 74,
-   "h_score": 74,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Backend",
-    "Full stack",
-    "Docker",
-    "Redis",
-    "Queues"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer",
-   "title": "Junior AI/ML Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:51:21+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 74,
-   "h_score": 74,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
    "title": "Senior React Full-stack Developer",
@@ -145,8 +41,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 64,
-   "h_score": 64,
+   "score": 54,
+   "h_score": 54,
    "skills_hit": [
     "Python",
     "TypeScript",
@@ -163,57 +59,7 @@
     "asks 5+ yrs"
    ],
    "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-software-engineer",
-   "title": "Junior Software Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:49:17+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 60,
-   "h_score": 60,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Backend",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/software-engineer",
-   "title": "Software Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:52:23+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 54,
-   "h_score": 54,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Redis",
-    "React",
-    "Next.js"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
@@ -240,6 +86,28 @@
    "penalties": [],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-growth-engineer-recruiting-people-paris-30084",
+   "title": "Growth Engineer, Recruiting & People",
+   "company": "Genesis",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/genesis/growth-engineer-recruiting-people-paris-30084",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T00:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 48,
+   "h_score": 48,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "gh-sourcegraph91-6185008004",
@@ -270,71 +138,33 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/react-engineer",
-   "title": "React Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/react-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:52:56+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance",
+   "title": "Senior AI Applications Engineer, Finance",
+   "company": "Instacart",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-11T18:33:30+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 40,
-   "h_score": 40,
-   "skills_hit": [
-    "TypeScript",
-    "React",
-    "Next.js"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-frontend-developer",
-   "title": "Junior Frontend Developer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-frontend-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23T08:50:51+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 40,
-   "h_score": 40,
-   "skills_hit": [
-    "TypeScript",
-    "React",
-    "Next.js"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-finance-ai-automation-analyst-amsterdam-274254",
-   "title": "Finance AI & Automation Analyst",
-   "company": "Experiencegift",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T03:31:50+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 40,
-   "h_score": 40,
+   "path": "remote",
+   "visa": null,
+   "score": 38,
+   "h_score": 38,
    "skills_hit": [
     "Python",
-    "Payments"
+    "TypeScript",
+    "LLM",
+    "FastAPI",
+    "RAG",
+    "Evals",
+    "Full stack",
+    "React"
    ],
    "penalties": [
-    "weak skill overlap"
+    "senior title"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1",
@@ -369,36 +199,6 @@
    "is_new": false
   },
   {
-   "id": "hn-50818380",
-   "title": "Senior Full Stack Developer (AI-first)",
-   "company": "TalentGro Global",
-   "location": "TalentGro Global, Hybrid",
-   "url": "https://news.ycombinator.com/item?id=50818380",
-   "source": "HN Who's Hiring",
-   "posted": "2026-12-09T04:24:25+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 36,
-   "h_score": 36,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "AWS",
-    "Full stack",
-    "Docker",
-    "Redis",
-    "React",
-    "Next.js"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "hn-50759755",
    "title": "Backend Software Engineer",
    "company": "Enveritas (YC S18, non-profit)",
@@ -422,30 +222,6 @@
    "penalties": [],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "arbeitnow-senior-software-engineer-backend-london-421578",
-   "title": "Senior Software Engineer - Backend",
-   "company": "Deducta",
-   "location": "London (London Bridge)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deducta/senior-software-engineer-backend-london-421578",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T06:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 34,
-   "h_score": 34,
-   "skills_hit": [
-    "TypeScript",
-    "Backend"
-   ],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "wn-https://www.workingnomads.com/job/go/2087194/",
@@ -498,6 +274,49 @@
     "Queues"
    ],
    "penalties": [],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
+   "title": "Launch your own AI product: monthly allowance from day one + profit share",
+   "company": "Arkscale Ventures",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24T08:36:51+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-finance-ai-automation-analyst-amsterdam-274254",
+   "title": "Finance AI & Automation Analyst",
+   "company": "Experiencegift",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T03:31:50+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [
+    "Python",
+    "Payments"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
    "llm": null,
    "is_new": false
   },
@@ -582,6 +401,31 @@
    "is_new": false
   },
   {
+   "id": "arbeitnow-senior-software-engineer-london-165129",
+   "title": "Senior Software Engineer",
+   "company": "Getscope",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/getscope/senior-software-engineer-london-165129",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:18+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 28,
+   "h_score": 28,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Agents"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "wn-https://www.workingnomads.com/job/go/2097825/",
    "title": "Senior Magento Developer",
    "company": "lemon.io",
@@ -643,6 +487,74 @@
    "is_new": false
   },
   {
+   "id": "arbeitnow-launcher-propulsion-functional-engineer-munich-464021",
+   "title": "Launcher Propulsion Functional Engineer",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 26,
+   "h_score": 26,
+   "skills_hit": [
+    "Python"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-lead-analytics-engineer-borrowing-cardiff-275287",
+   "title": "Lead Analytics Engineer, Borrowing",
+   "company": "Monzoreferrals",
+   "location": "Cardiff",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-analytics-engineer-borrowing-cardiff-275287",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T03:55:24+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 24,
+   "h_score": 24,
+   "skills_hit": [
+    "Backend",
+    "LLM"
+   ],
+   "penalties": [
+    "senior title",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-controls-engineer-london-226840",
+   "title": "Controls Engineer",
+   "company": "Wayve",
+   "location": "London, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/controls-engineer-london-226840",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T03:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 24,
+   "h_score": 24,
+   "skills_hit": [
+    "Evals"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
    "title": "Sr. AI Engineer",
    "company": "6sense",
@@ -672,24 +584,20 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-senior-product-engineer-london-151468",
-   "title": "Senior Product Engineer",
-   "company": "Deducta",
-   "location": "London (London Bridge)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deducta/senior-product-engineer-london-151468",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T06:40:14+00:00",
+   "id": "himalayas-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share",
+   "title": "Launch your own software desk: monthly allowance from day one + profit share",
+   "company": "Arkscale Ventures",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24T08:35:54+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 22,
-   "h_score": 22,
-   "skills_hit": [
-    "TypeScript",
-    "Agents"
-   ],
+   "path": "remote",
+   "visa": null,
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [],
    "penalties": [
-    "senior title",
     "weak skill overlap"
    ],
    "llm": null,
@@ -776,29 +684,6 @@
    "is_new": false
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
-   "title": "Software Engineer - Product",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T18:32:26+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 18,
-   "h_score": 18,
-   "skills_hit": [
-    "TypeScript",
-    "Backend",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
    "title": "Senior PHP Developer, AI-assisted (part-time contract)",
    "company": "NetworkTigers, Inc.",
@@ -819,7 +704,7 @@
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
@@ -931,6 +816,27 @@
    ],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-mmod-protection-hardware-and-analysis-engineer-munich-81373",
+   "title": "MMOD Protection Hardware and Analysis Engineer",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 10,
+   "h_score": 10,
+   "skills_hit": [],
+   "penalties": [
+    "asks 5+ yrs",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "gh-canonical-8456286",
@@ -1076,28 +982,6 @@
    "penalties": [
     "senior title",
     "asks 9+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
-   "title": "Security Software Engineer",
-   "company": "Tailscale",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-09T18:31:26+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Full stack"
-   ],
-   "penalties": [
-    "weak skill overlap"
    ],
    "llm": null,
    "is_new": false
