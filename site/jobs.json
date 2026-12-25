@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T12:10:27.873381+00:00",
+ "generated_at": "2026-12-25T11:58:29.493049+00:00",
  "stats": {
   "Remotive": 12,
   "RemoteOK": 100,
-  "WeWorkRemotely": 346,
+  "WeWorkRemotely": 326,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 37,
@@ -15,7 +15,7 @@
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 2,
   "greenhouse:mozilla": 129,
-  "greenhouse:gitlab": 245,
+  "greenhouse:gitlab": 246,
   "greenhouse:consensys": 9,
   "greenhouse:okx": 423,
   "greenhouse:elastic": 316,
@@ -28,8 +28,80 @@
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3690,
+ "rejected_count": 3687,
  "jobs": [
+  {
+   "id": "arbeitnow-applied-ai-engineer-london-301075",
+   "title": "Applied AI Engineer",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/applied-ai-engineer-london-301075",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 66,
+   "h_score": 66,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM",
+    "Evals",
+    "Agents"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-graduate-applied-ai-engineer-london-8267",
+   "title": "Graduate Applied AI Engineer",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/graduate-applied-ai-engineer-london-8267",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 62,
+   "h_score": 62,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM",
+    "Evals"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-senior-applied-ai-engineer-london-276884",
+   "title": "Senior Applied AI Engineer",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/senior-applied-ai-engineer-london-276884",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 54,
+   "h_score": 54,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM",
+    "Evals"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": true
+  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
    "title": "Senior React Full-stack Developer",
@@ -62,30 +134,31 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-python-backend-engineer-amsterdam-166235",
-   "title": "Python Backend Engineer",
-   "company": "Teampicnic",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20T03:55:36+00:00",
+   "id": "jobicy-171460",
+   "title": "Senior Site Reliability Engineer - Public Cloud",
+   "company": "Canonical",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+   "source": "Jobicy",
+   "posted": "2026-12-25T08:22:06+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 50,
-   "h_score": 50,
+   "path": "remote",
+   "visa": null,
+   "score": 44,
+   "h_score": 44,
    "skills_hit": [
     "Python",
     "PostgreSQL",
-    "Backend",
-    "FastAPI",
     "AWS",
-    "Docker",
-    "Kubernetes"
+    "Kubernetes",
+    "Terraform",
+    "Redis"
    ],
-   "penalties": [],
+   "penalties": [
+    "senior title"
+   ],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "arbeitnow-growth-engineer-recruiting-people-paris-30084",
@@ -98,8 +171,8 @@
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 48,
-   "h_score": 48,
+   "score": 38,
+   "h_score": 38,
    "skills_hit": [
     "Python",
     "TypeScript",
@@ -108,34 +181,6 @@
    "penalties": [],
    "llm": null,
    "is_new": true
-  },
-  {
-   "id": "gh-sourcegraph91-6185008004",
-   "title": "ML & Agentic Systems Engineer [IC4]",
-   "company": "sourcegraph91",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6185008004",
-   "source": "Greenhouse:sourcegraph91",
-   "posted": "2026-12-10T18:57:24-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 42,
-   "h_score": 42,
-   "skills_hit": [
-    "TypeScript",
-    "PostgreSQL",
-    "Backend",
-    "LLM",
-    "GraphQL",
-    "Evals",
-    "Agents",
-    "Payments",
-    "Docker"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance",
@@ -224,36 +269,6 @@
    "is_new": false
   },
   {
-   "id": "wn-https://www.workingnomads.com/job/go/2087194/",
-   "title": "Senior C++ Developer",
-   "company": "lemon.io",
-   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
-   "url": "https://www.workingnomads.com/job/go/2087194/",
-   "source": "WorkingNomads",
-   "posted": "2026-12-10T07:59:28-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 34,
-   "h_score": 34,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "Backend",
-    "LLM",
-    "AWS",
-    "Full stack",
-    "Docker",
-    "React"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "hn-50836431",
    "title": "Founding Engineer (Full-stack)",
    "company": "Pango.ai (YC S26)",
@@ -276,26 +291,6 @@
    "penalties": [],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
-   "title": "Launch your own AI product: monthly allowance from day one + profit share",
-   "company": "Arkscale Ventures",
-   "location": "Worldwide",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24T08:36:51+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 30,
-   "h_score": 30,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "arbeitnow-finance-ai-automation-analyst-amsterdam-274254",
@@ -401,31 +396,6 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-senior-software-engineer-london-165129",
-   "title": "Senior Software Engineer",
-   "company": "Getscope",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/getscope/senior-software-engineer-london-165129",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T09:40:18+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 28,
-   "h_score": 28,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Agents"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
    "id": "wn-https://www.workingnomads.com/job/go/2097825/",
    "title": "Senior Magento Developer",
    "company": "lemon.io",
@@ -454,76 +424,20 @@
    "is_new": false
   },
   {
-   "id": "wn-https://www.workingnomads.com/job/go/2087124/",
-   "title": "Senior DevOps Engineer",
-   "company": "lemon.io",
-   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
-   "url": "https://www.workingnomads.com/job/go/2087124/",
-   "source": "WorkingNomads",
-   "posted": "2026-12-10T07:58:34-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 28,
-   "h_score": 28,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "Backend",
-    "LLM",
-    "AWS",
-    "Full stack",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "React"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-launcher-propulsion-functional-engineer-munich-464021",
-   "title": "Launcher Propulsion Functional Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+   "id": "arbeitnow-ai-transformation-lead-london-350907",
+   "title": "AI Transformation Lead",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/ai-transformation-lead-london-350907",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T09:40:16+00:00",
+   "posted": "2026-12-24T15:40:16+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
    "score": 26,
    "h_score": 26,
    "skills_hit": [
-    "Python"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-lead-analytics-engineer-borrowing-cardiff-275287",
-   "title": "Lead Analytics Engineer, Borrowing",
-   "company": "Monzoreferrals",
-   "location": "Cardiff",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-analytics-engineer-borrowing-cardiff-275287",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T03:55:24+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "Backend",
-    "LLM"
+    "Agents"
    ],
    "penalties": [
     "senior title",
@@ -533,13 +447,13 @@
    "is_new": true
   },
   {
-   "id": "arbeitnow-controls-engineer-london-226840",
-   "title": "Controls Engineer",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/controls-engineer-london-226840",
+   "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
+   "title": "Forward Deployed Engineer",
+   "company": "Riverflex",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/riverflex/forward-deployed-engineer-amsterdam-210650",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T03:40:13+00:00",
+   "posted": "2026-12-25T00:31:32+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
@@ -555,49 +469,21 @@
    "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
-   "title": "Sr. AI Engineer",
-   "company": "6sense",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-10T18:33:40+00:00",
+   "id": "arbeitnow-graduate-ai-transformation-lead-london-334716",
+   "title": "Graduate AI Transformation Lead",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/graduate-ai-transformation-lead-london-334716",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:16+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "Python",
-    "LLM",
-    "AWS",
-    "Evals",
-    "Agents",
-    "Payments",
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share",
-   "title": "Launch your own software desk: monthly allowance from day one + profit share",
-   "company": "Arkscale Ventures",
-   "location": "Worldwide",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24T08:35:54+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 20,
-   "h_score": 20,
+   "path": "visa",
+   "visa": "yes",
+   "score": 22,
+   "h_score": 22,
    "skills_hit": [],
    "penalties": [
+    "senior title",
     "weak skill overlap"
    ],
    "llm": null,
@@ -655,56 +541,75 @@
    "is_new": false
   },
   {
-   "id": "wn-https://www.workingnomads.com/job/go/2087212/",
-   "title": "Senior Vue Developer",
-   "company": "lemon.io",
-   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
-   "url": "https://www.workingnomads.com/job/go/2087212/",
-   "source": "WorkingNomads",
-   "posted": "2026-12-10T08:12:10-05:00",
+   "id": "arbeitnow-senior-software-engineer-london-165129",
+   "title": "Senior Software Engineer",
+   "company": "Getscope",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/getscope/senior-software-engineer-london-165129",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:18+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 18,
    "h_score": 18,
    "skills_hit": [
     "Python",
     "TypeScript",
-    "Node.js",
-    "Backend",
-    "LLM",
-    "Full stack",
-    "React"
+    "Agents"
    ],
    "penalties": [
     "senior title",
     "asks 5+ yrs"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
-   "title": "Senior PHP Developer, AI-assisted (part-time contract)",
-   "company": "NetworkTigers, Inc.",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-22T04:09:26+00:00",
+   "id": "arbeitnow-senior-ai-transformation-lead-london-458176",
+   "title": "Senior AI Transformation Lead",
+   "company": "Resonance",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/senior-ai-transformation-lead-london-458176",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:15+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 16,
    "h_score": 16,
    "skills_hit": [
-    "Full stack"
+    "Agents"
    ],
    "penalties": [
     "senior title",
+    "asks 5+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-launcher-propulsion-functional-engineer-munich-464021",
+   "title": "Launcher Propulsion Functional Engineer",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 16,
+   "h_score": 16,
+   "skills_hit": [
+    "Python"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
@@ -737,31 +642,50 @@
    "is_new": false
   },
   {
-   "id": "gh-canonical-8476430",
-   "title": "Senior Site Reliability Engineer - Public Cloud",
-   "company": "canonical",
-   "location": "Home Based - Americas; Home based - EMEA",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
-   "source": "Greenhouse:canonical",
-   "posted": "2026-12-11T09:39:36-05:00",
+   "id": "arbeitnow-lead-analytics-engineer-borrowing-cardiff-275287",
+   "title": "Lead Analytics Engineer, Borrowing",
+   "company": "Monzoreferrals",
+   "location": "Cardiff",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-analytics-engineer-borrowing-cardiff-275287",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T03:55:24+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 14,
    "h_score": 14,
    "skills_hit": [
-    "Python",
-    "PostgreSQL",
-    "AWS",
-    "Kubernetes",
-    "Terraform",
-    "Redis"
+    "Backend",
+    "LLM"
    ],
    "penalties": [
-    "senior title"
+    "senior title",
+    "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-controls-engineer-london-226840",
+   "title": "Controls Engineer",
+   "company": "Wayve",
+   "location": "London, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/controls-engineer-london-226840",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T03:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "Evals"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-risk-ml-and-ai",
@@ -818,27 +742,6 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-mmod-protection-hardware-and-analysis-engineer-munich-81373",
-   "title": "MMOD Protection Hardware and Analysis Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T09:40:16+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 10,
-   "h_score": 10,
-   "skills_hit": [],
-   "penalties": [
-    "asks 5+ yrs",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
    "id": "gh-canonical-8456286",
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
    "company": "canonical",
@@ -860,6 +763,50 @@
    ],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
+   "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+   "company": "NetworkTigers, Inc.",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-22T04:09:26+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 6,
+   "h_score": 6,
+   "skills_hit": [
+    "Full stack"
+   ],
+   "penalties": [
+    "senior title",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "arbeitnow-mmod-protection-hardware-and-analysis-engineer-munich-81373",
+   "title": "MMOD Protection Hardware and Analysis Engineer",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T09:40:16+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 0,
+   "h_score": 0,
+   "skills_hit": [],
+   "penalties": [
+    "asks 5+ yrs",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "gh-canonical-4417916",
@@ -956,32 +903,6 @@
    "penalties": [
     "senior title",
     "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
-   "title": "Senior Backend Product Software Engineer",
-   "company": "Dropbox",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-10T18:32:28+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python",
-    "Backend",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 9+ yrs"
    ],
    "llm": null,
    "is_new": false
