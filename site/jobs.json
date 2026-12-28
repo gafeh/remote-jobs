@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-27T11:37:40.684774+00:00",
+ "generated_at": "2026-12-28T13:57:12.912161+00:00",
  "stats": {
-  "Remotive": 11,
+  "Remotive": 10,
   "RemoteOK": 100,
-  "WeWorkRemotely": 306,
+  "WeWorkRemotely": 292,
   "Himalayas": 300,
   "Jobicy": 100,
-  "WorkingNomads": 35,
+  "WorkingNomads": 34,
   "HN Who's Hiring": 405,
-  "Arbeitnow": 1500,
+  "Arbeitnow": 1491,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 2,
   "greenhouse:mozilla": 129,
-  "greenhouse:gitlab": 246,
+  "greenhouse:gitlab": 245,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 423,
-  "greenhouse:elastic": 316,
+  "greenhouse:okx": 425,
+  "greenhouse:elastic": 315,
   "greenhouse:labelbox": 14,
   "ashby:supabase": 77,
   "ashby:posthog": 6,
@@ -28,8 +28,31 @@
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3589,
+ "rejected_count": 3636,
  "jobs": [
+  {
+   "id": "jobicy-172421",
+   "title": "Platform Engineer - Database",
+   "company": "Supabase",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+   "source": "Jobicy",
+   "posted": "2026-12-28T08:15:52+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 56,
+   "h_score": 56,
+   "skills_hit": [
+    "PostgreSQL",
+    "AWS",
+    "Full stack",
+    "Terraform"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
   {
    "id": "arbeitnow-applied-ai-engineer-berlin-5119",
    "title": "Applied AI Engineer",
@@ -41,8 +64,8 @@
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 56,
-   "h_score": 56,
+   "score": 46,
+   "h_score": 46,
    "skills_hit": [
     "Python",
     "TypeScript",
@@ -52,55 +75,7 @@
    ],
    "penalties": [],
    "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-graduate-applied-ai-engineer-berlin-74945",
-   "title": "Graduate Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 52,
-   "h_score": 52,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-senior-applied-ai-engineer-berlin-79583",
-   "title": "Senior Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 44,
-   "h_score": 44,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
@@ -134,50 +109,27 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent",
-   "title": "Backend Engineer - AI Coding Agent",
-   "company": "Mercor",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27T02:07:09+00:00",
+   "id": "arbeitnow-graduate-applied-ai-engineer-berlin-74945",
+   "title": "Graduate Applied AI Engineer",
+   "company": "Resonance",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:14+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 42,
    "h_score": 42,
    "skills_hit": [
     "Python",
-    "Backend"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/research-engineer-ai-evals-2607313545",
-   "title": "Research Engineer, AI Evals",
-   "company": "Clera",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/clera/jobs/research-engineer-ai-evals-2607313545?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27T01:44:09+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 40,
-   "h_score": 40,
-   "skills_hit": [
-    "Python",
+    "TypeScript",
+    "LLM",
     "Evals"
    ],
-   "penalties": [
-    "weak skill overlap"
-   ],
+   "penalties": [],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hn-50759755",
@@ -205,26 +157,29 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/foxelli-group/jobs/ai-script-editor-100-remote",
-   "title": "AI Script Editor| 100% Remote",
-   "company": "Foxelli Group",
-   "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Estonia, Greece, Kosovo, Latvia, Lithuania, Malta, Moldova, Montenegro, North Macedonia, Poland, Portugal, Romania, Serbia, Slovakia, Slovenia, South Africa, Turkey, United Kingdom",
-   "url": "https://himalayas.app/companies/foxelli-group/jobs/ai-script-editor-100-remote?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27T01:52:29+00:00",
+   "id": "arbeitnow-senior-applied-ai-engineer-berlin-79583",
+   "title": "Senior Applied AI Engineer",
+   "company": "Resonance",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:14+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
+   "path": "visa",
+   "visa": "yes",
    "score": 34,
    "h_score": 34,
    "skills_hit": [
-    "Payments"
+    "Python",
+    "TypeScript",
+    "LLM",
+    "Evals"
    ],
    "penalties": [
-    "weak skill overlap"
+    "senior title"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hn-50836431",
@@ -249,6 +204,26 @@
    "penalties": [],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/clera/jobs/ai-forward-deployed-strategist-38696889",
+   "title": "AI Forward Deployed Strategist",
+   "company": "Clera",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/clera/jobs/ai-forward-deployed-strategist-38696889?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28T02:58:48+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "hn-50911461",
@@ -350,21 +325,61 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-research-engineer-product-london-472195",
-   "title": "Research Engineer, Product",
-   "company": "True Talent Solutions Partners",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
+   "id": "arbeitnow-security-engineer-identity-and-devices-london-united-kingdom-412445",
+   "title": "Security Engineer (Identity and Devices)",
+   "company": "Plasma",
+   "location": "London, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
    "source": "Arbeitnow",
-   "posted": "2026-12-27T03:40:14+00:00",
+   "posted": "2026-12-27T15:40:14+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
    "score": 24,
    "h_score": 24,
    "skills_hit": [
-    "Evals"
+    "Payments"
    ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-thermal-engineer-reading-24946",
+   "title": "Thermal Engineer",
+   "company": "Neworbit",
+   "location": "Reading, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28T12:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-welding-engineer-bordeaux-37449",
+   "title": "Welding Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27T21:40:20+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 20,
+   "h_score": 20,
+   "skills_hit": [],
    "penalties": [
     "weak skill overlap"
    ],
@@ -418,66 +433,13 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-ai-transformation-lead-berlin-445361",
-   "title": "AI Transformation Lead",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361",
+   "id": "arbeitnow-research-engineer-product-london-472195",
+   "title": "Research Engineer, Product",
+   "company": "True Talent Solutions Partners",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 16,
-   "h_score": 16,
-   "skills_hit": [
-    "Agents"
-   ],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience",
-   "title": "Senior Software Engineer, Agentic Ads Experience",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-13T18:31:14+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 16,
-   "h_score": 16,
-   "skills_hit": [
-    "Python",
-    "LLM",
-    "RAG",
-    "Evals",
-    "Agents",
-    "Payments",
-    "Full stack",
-    "Queues"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
-   "title": "Forward Deployed Engineer",
-   "company": "Riverflex",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/riverflex/forward-deployed-engineer-amsterdam-210650",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25T00:31:32+00:00",
+   "posted": "2026-12-27T03:40:14+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
@@ -493,32 +455,11 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-graduate-ai-transformation-lead-berlin-433792",
-   "title": "Graduate AI Transformation Lead",
+   "id": "arbeitnow-ai-transformation-lead-berlin-445361",
+   "title": "AI Transformation Lead",
    "company": "Resonance",
    "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 12,
-   "h_score": 12,
-   "skills_hit": [],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-senior-ai-transformation-lead-berlin-410310",
-   "title": "Senior AI Transformation Lead",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361",
    "source": "Arbeitnow",
    "posted": "2026-12-24T15:40:14+00:00",
    "salary": "",
@@ -531,11 +472,10 @@
    ],
    "penalties": [
     "senior title",
-    "asks 5+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "arbeitnow-launcher-propulsion-functional-engineer-munich-464021",
@@ -583,6 +523,49 @@
    "is_new": false
   },
   {
+   "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
+   "title": "Forward Deployed Engineer",
+   "company": "Riverflex",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/riverflex/forward-deployed-engineer-amsterdam-210650",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25T00:31:32+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 4,
+   "h_score": 4,
+   "skills_hit": [
+    "Evals"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "arbeitnow-graduate-ai-transformation-lead-berlin-433792",
+   "title": "Graduate AI Transformation Lead",
+   "company": "Resonance",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:14+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 2,
+   "h_score": 2,
+   "skills_hit": [],
+   "penalties": [
+    "senior title",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
    "id": "arbeitnow-tcs-and-eclss-certification-engineer-bordeaux-25183",
    "title": "TCS and ECLSS Certification Engineer",
    "company": "The Exploration Company",
@@ -598,6 +581,30 @@
    "skills_hit": [],
    "penalties": [
     "asks 8+ yrs",
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "arbeitnow-senior-ai-transformation-lead-berlin-410310",
+   "title": "Senior AI Transformation Lead",
+   "company": "Resonance",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T15:40:14+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 0,
+   "h_score": 0,
+   "skills_hit": [
+    "Agents"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
@@ -667,32 +674,6 @@
    ],
    "penalties": [
     "senior title"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
-   "title": "Senior Forward Deployed Engineer (Sr FDE)",
-   "company": "Databricks",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-13T18:30:48+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Evals",
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 6+ yrs"
    ],
    "llm": null,
    "is_new": false
