@@ -1,81 +1,135 @@
 {
- "generated_at": "2026-12-28T13:57:12.912161+00:00",
+ "generated_at": "2026-12-29T13:20:44.757798+00:00",
  "stats": {
   "Remotive": 10,
   "RemoteOK": 100,
-  "WeWorkRemotely": 292,
+  "WeWorkRemotely": 281,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 34,
-  "HN Who's Hiring": 405,
-  "Arbeitnow": 1491,
+  "HN Who's Hiring": 404,
+  "Arbeitnow": 1468,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 2,
   "greenhouse:mozilla": 129,
-  "greenhouse:gitlab": 245,
+  "greenhouse:gitlab": 244,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 425,
-  "greenhouse:elastic": 315,
+  "greenhouse:okx": 424,
+  "greenhouse:elastic": 312,
   "greenhouse:labelbox": 14,
-  "ashby:supabase": 77,
+  "ashby:supabase": 76,
   "ashby:posthog": 6,
   "ashby:railway": 7,
-  "ashby:oyster": 15,
+  "ashby:oyster": 16,
   "ashby:zapier": 2,
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3636,
+ "rejected_count": 3588,
  "jobs": [
   {
-   "id": "jobicy-172421",
-   "title": "Platform Engineer - Database",
-   "company": "Supabase",
+   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer",
+   "title": "New Grad AI Engineer",
+   "company": "Rezifi",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29T10:23:58+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 74,
+   "h_score": 74,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "LLM",
+    "Evals"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-software-engineer",
+   "title": "New Grad Software Engineer",
+   "company": "Rezifi",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/rezifi/jobs/junior-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29T10:23:51+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 60,
+   "h_score": 60,
+   "skills_hit": [
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Backend",
+    "Full stack",
+    "React"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "ashby-oyster-34e9f726-4461-4ef7-9724-a0aba8c72a76",
+   "title": "Senior AI Solutions Engineer",
+   "company": "oyster",
    "location": "EMEA",
-   "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
-   "source": "Jobicy",
-   "posted": "2026-12-28T08:15:52+00:00",
+   "url": "https://jobs.ashbyhq.com/oyster/34e9f726-4461-4ef7-9724-a0aba8c72a76",
+   "source": "Ashby:oyster",
+   "posted": "2026-12-29T13:00:36.271000+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 56,
    "h_score": 56,
    "skills_hit": [
-    "PostgreSQL",
-    "AWS",
-    "Full stack",
-    "Terraform"
+    "Python",
+    "LLM",
+    "RAG",
+    "Evals",
+    "Agents"
    ],
-   "penalties": [],
+   "penalties": [
+    "senior title"
+   ],
    "llm": null,
    "is_new": true
   },
   {
-   "id": "arbeitnow-applied-ai-engineer-berlin-5119",
-   "title": "Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+   "id": "arbeitnow-founding-engineer-london-160822",
+   "title": "Founding Engineer",
+   "company": "True Talent Solutions Partners",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
+   "posted": "2026-12-28T21:40:15+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 46,
-   "h_score": 46,
+   "score": 56,
+   "h_score": 56,
    "skills_hit": [
     "Python",
-    "TypeScript",
-    "LLM",
-    "Evals",
-    "Agents"
+    "Backend",
+    "AWS",
+    "Agents",
+    "Full stack",
+    "React"
    ],
    "penalties": [],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
@@ -109,29 +163,6 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-graduate-applied-ai-engineer-berlin-74945",
-   "title": "Graduate Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 42,
-   "h_score": 42,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "hn-50759755",
    "title": "Backend Software Engineer",
    "company": "Enveritas (YC S18, non-profit)",
@@ -153,31 +184,6 @@
     "Terraform"
    ],
    "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-senior-applied-ai-engineer-berlin-79583",
-   "title": "Senior Applied AI Engineer",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 34,
-   "h_score": 34,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [
-    "senior title"
-   ],
    "llm": null,
    "is_new": false
   },
@@ -204,26 +210,6 @@
    "penalties": [],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/ai-forward-deployed-strategist-38696889",
-   "title": "AI Forward Deployed Strategist",
-   "company": "Clera",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/clera/jobs/ai-forward-deployed-strategist-38696889?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-28T02:58:48+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 30,
-   "h_score": 30,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "hn-50911461",
@@ -275,141 +261,6 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-growth-engineer-recruiting-people-paris-30084",
-   "title": "Growth Engineer, Recruiting & People",
-   "company": "Genesis",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/genesis/growth-engineer-recruiting-people-paris-30084",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T00:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 28,
-   "h_score": 28,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wn-https://www.workingnomads.com/job/go/2097825/",
-   "title": "Senior Magento Developer",
-   "company": "lemon.io",
-   "location": "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
-   "url": "https://www.workingnomads.com/job/go/2097825/",
-   "source": "WorkingNomads",
-   "posted": "2026-12-14T14:00:37-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 28,
-   "h_score": 28,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "Backend",
-    "LLM",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-security-engineer-identity-and-devices-london-united-kingdom-412445",
-   "title": "Security Engineer (Identity and Devices)",
-   "company": "Plasma",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 24,
-   "h_score": 24,
-   "skills_hit": [
-    "Payments"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-thermal-engineer-reading-24946",
-   "title": "Thermal Engineer",
-   "company": "Neworbit",
-   "location": "Reading, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
-   "source": "Arbeitnow",
-   "posted": "2026-12-28T12:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 20,
-   "h_score": 20,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-welding-engineer-bordeaux-37449",
-   "title": "Welding Engineer",
-   "company": "The Exploration Company",
-   "location": "Bordeaux",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27T21:40:20+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 20,
-   "h_score": 20,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-finance-ai-automation-analyst-amsterdam-274254",
-   "title": "Finance AI & Automation Analyst",
-   "company": "Experiencegift",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T03:31:50+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 20,
-   "h_score": 20,
-   "skills_hit": [
-    "Python",
-    "Payments"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "gh-canonical-2804965",
    "title": "Web Developer",
    "company": "canonical",
@@ -431,6 +282,28 @@
    "penalties": [],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-security-engineer-identity-and-devices-london-united-kingdom-412445",
+   "title": "Security Engineer (Identity and Devices)",
+   "company": "Plasma",
+   "location": "London, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27T15:40:14+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 14,
+   "h_score": 14,
+   "skills_hit": [
+    "Payments"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "arbeitnow-research-engineer-product-london-472195",
@@ -455,72 +328,24 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-ai-transformation-lead-berlin-445361",
-   "title": "AI Transformation Lead",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 6,
-   "h_score": 6,
-   "skills_hit": [
-    "Agents"
-   ],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-launcher-propulsion-functional-engineer-munich-464021",
-   "title": "Launcher Propulsion Functional Engineer",
+   "id": "arbeitnow-welding-engineer-bordeaux-37449",
+   "title": "Welding Engineer",
    "company": "The Exploration Company",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+   "location": "Bordeaux",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T09:40:16+00:00",
+   "posted": "2026-12-27T21:40:20+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 6,
-   "h_score": 6,
-   "skills_hit": [
-    "Python"
-   ],
+   "score": 10,
+   "h_score": 10,
+   "skills_hit": [],
    "penalties": [
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
-   "title": "Senior PHP Developer, AI-assisted (part-time contract)",
-   "company": "NetworkTigers, Inc.",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-22T04:09:26+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 6,
-   "h_score": 6,
-   "skills_hit": [
-    "Full stack"
-   ],
-   "penalties": [
-    "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
@@ -539,27 +364,6 @@
     "Evals"
    ],
    "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-graduate-ai-transformation-lead-berlin-433792",
-   "title": "Graduate AI Transformation Lead",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 2,
-   "h_score": 2,
-   "skills_hit": [],
-   "penalties": [
-    "senior title",
     "weak skill overlap"
    ],
    "llm": null,
@@ -587,45 +391,23 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-senior-ai-transformation-lead-berlin-410310",
-   "title": "Senior AI Transformation Lead",
-   "company": "Resonance",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T15:40:14+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
+   "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+   "company": "NetworkTigers, Inc.",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-22T04:09:26+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
+   "path": "remote",
+   "visa": null,
    "score": 0,
    "h_score": 0,
    "skills_hit": [
-    "Agents"
+    "Full stack"
    ],
    "penalties": [
     "senior title",
-    "asks 5+ yrs",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-mmod-protection-hardware-and-analysis-engineer-munich-81373",
-   "title": "MMOD Protection Hardware and Analysis Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24T09:40:16+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [],
-   "penalties": [
-    "asks 5+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
