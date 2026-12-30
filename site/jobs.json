@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T13:20:44.757798+00:00",
+ "generated_at": "2026-12-30T12:35:42.028308+00:00",
  "stats": {
   "Remotive": 10,
   "RemoteOK": 100,
-  "WeWorkRemotely": 281,
+  "WeWorkRemotely": 271,
   "Himalayas": 300,
   "Jobicy": 100,
-  "WorkingNomads": 34,
+  "WorkingNomads": 35,
   "HN Who's Hiring": 404,
-  "Arbeitnow": 1468,
+  "Arbeitnow": 1445,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
@@ -17,77 +17,27 @@
   "greenhouse:mozilla": 129,
   "greenhouse:gitlab": 244,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 424,
-  "greenhouse:elastic": 312,
+  "greenhouse:okx": 418,
+  "greenhouse:elastic": 297,
   "greenhouse:labelbox": 14,
   "ashby:supabase": 76,
   "ashby:posthog": 6,
   "ashby:railway": 7,
-  "ashby:oyster": 16,
-  "ashby:zapier": 2,
+  "ashby:oyster": 15,
+  "ashby:zapier": 1,
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3588,
+ "rejected_count": 3547,
  "jobs": [
   {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer",
-   "title": "New Grad AI Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-29T10:23:58+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 74,
-   "h_score": 74,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rezifi/jobs/junior-software-engineer",
-   "title": "New Grad Software Engineer",
-   "company": "Rezifi",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/rezifi/jobs/junior-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-29T10:23:51+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 60,
-   "h_score": 60,
-   "skills_hit": [
-    "TypeScript",
-    "Node.js",
-    "PostgreSQL",
-    "Backend",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "ashby-oyster-34e9f726-4461-4ef7-9724-a0aba8c72a76",
-   "title": "Senior AI Solutions Engineer",
-   "company": "oyster",
-   "location": "EMEA",
-   "url": "https://jobs.ashbyhq.com/oyster/34e9f726-4461-4ef7-9724-a0aba8c72a76",
-   "source": "Ashby:oyster",
-   "posted": "2026-12-29T13:00:36.271000+00:00",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12",
+   "title": "Senior Backend Developer (Python)",
+   "company": "Proxify AB",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-30T11:57:29+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
@@ -95,10 +45,42 @@
    "h_score": 56,
    "skills_hit": [
     "Python",
-    "LLM",
-    "RAG",
-    "Evals",
-    "Agents"
+    "PostgreSQL",
+    "Backend",
+    "Django",
+    "AWS",
+    "Payments",
+    "Docker",
+    "Kubernetes"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "jobicy-173348",
+   "title": "Senior Backend Engineer",
+   "company": "Monzo",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-30T04:23:12+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 54,
+   "h_score": 54,
+   "skills_hit": [
+    "Backend",
+    "AWS",
+    "Payments",
+    "Docker",
+    "Kubernetes",
+    "React",
+    "Queues"
    ],
    "penalties": [
     "senior title"
@@ -117,8 +99,8 @@
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 56,
-   "h_score": 56,
+   "score": 46,
+   "h_score": 46,
    "skills_hit": [
     "Python",
     "Backend",
@@ -132,35 +114,32 @@
    "is_new": true
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
-   "title": "Senior React Full-stack Developer",
-   "company": "Lemon.io",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "WeWorkRemotely",
-   "posted": "2026-12-22T18:58:07+00:00",
+   "id": "himalayas-https://himalayas.app/companies/tenna/jobs/senior-full-stack-software-engineer",
+   "title": "Senior Full Stack Software Engineer",
+   "company": "Tenna",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/tenna/jobs/senior-full-stack-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30T08:30:39+00:00",
    "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 44,
-   "h_score": 44,
+   "path": "visa",
+   "visa": "yes",
+   "score": 40,
+   "h_score": 40,
    "skills_hit": [
     "Python",
-    "TypeScript",
     "Node.js",
     "Backend",
-    "LLM",
     "AWS",
     "Full stack",
-    "React",
-    "Next.js"
+    "Docker"
    ],
    "penalties": [
     "senior title",
-    "asks 5+ yrs"
+    "asks 6+ yrs"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
    "id": "hn-50759755",
@@ -184,6 +163,64 @@
     "Terraform"
    ],
    "penalties": [],
+   "llm": null,
+   "is_new": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/cdk-global/jobs/sr-software-engineer",
+   "title": "Sr. Software Engineer",
+   "company": "CDK Global",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/cdk-global/jobs/sr-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30T09:08:44+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 34,
+   "h_score": 34,
+   "skills_hit": [
+    "PostgreSQL",
+    "Backend",
+    "AWS",
+    "Full stack",
+    "React"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "2026-12-22T18:58:07+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 34,
+   "h_score": 34,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Node.js",
+    "Backend",
+    "LLM",
+    "AWS",
+    "Full stack",
+    "React",
+    "Next.js"
+   ],
+   "penalties": [
+    "senior title",
+    "asks 5+ yrs"
+   ],
    "llm": null,
    "is_new": false
   },
@@ -261,44 +298,19 @@
    "is_new": false
   },
   {
-   "id": "gh-canonical-2804965",
-   "title": "Web Developer",
-   "company": "canonical",
-   "location": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/2804965",
-   "source": "Greenhouse:canonical",
-   "posted": "2026-12-15T10:10:23-05:00",
+   "id": "himalayas-https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer",
+   "title": "ROBOTICS ENGINEER",
+   "company": "Xeratech Robotics",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30T07:33:40+00:00",
    "salary": "",
    "path": "remote",
    "visa": null,
    "score": 20,
    "h_score": 20,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Node.js",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-security-engineer-identity-and-devices-london-united-kingdom-412445",
-   "title": "Security Engineer (Identity and Devices)",
-   "company": "Plasma",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27T15:40:14+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 14,
-   "h_score": 14,
-   "skills_hit": [
-    "Payments"
-   ],
+   "skills_hit": [],
    "penalties": [
     "weak skill overlap"
    ],
@@ -306,21 +318,19 @@
    "is_new": true
   },
   {
-   "id": "arbeitnow-research-engineer-product-london-472195",
-   "title": "Research Engineer, Product",
-   "company": "True Talent Solutions Partners",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
+   "id": "arbeitnow-thermal-engineer-reading-24946",
+   "title": "Thermal Engineer",
+   "company": "Neworbit",
+   "location": "Reading, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
    "source": "Arbeitnow",
-   "posted": "2026-12-27T03:40:14+00:00",
+   "posted": "2026-12-28T12:40:13+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 14,
-   "h_score": 14,
-   "skills_hit": [
-    "Evals"
-   ],
+   "score": 10,
+   "h_score": 10,
+   "skills_hit": [],
    "penalties": [
     "weak skill overlap"
    ],
@@ -345,7 +355,7 @@
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
@@ -432,30 +442,6 @@
    ],
    "penalties": [
     "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "gh-canonical-4417916",
-   "title": "Senior Web Engineer",
-   "company": "canonical",
-   "location": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/4417916",
-   "source": "Greenhouse:canonical",
-   "posted": "2026-12-15T10:09:51-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "REST",
-    "Docker",
-    "Kubernetes"
-   ],
-   "penalties": [
-    "senior title"
    ],
    "llm": null,
    "is_new": false
