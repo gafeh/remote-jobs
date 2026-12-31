@@ -1,35 +1,134 @@
 {
- "generated_at": "2026-12-30T12:35:42.028308+00:00",
+ "generated_at": "2026-12-31T12:54:07.530912+00:00",
  "stats": {
-  "Remotive": 10,
+  "Remotive": 9,
   "RemoteOK": 100,
-  "WeWorkRemotely": 271,
+  "WeWorkRemotely": 253,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 35,
-  "HN Who's Hiring": 404,
-  "Arbeitnow": 1445,
+  "HN Who's Hiring": 403,
+  "Arbeitnow": 1388,
   "greenhouse:canonical": 319,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
   "greenhouse:sourcegraph91": 8,
-  "greenhouse:netlify": 2,
-  "greenhouse:mozilla": 129,
-  "greenhouse:gitlab": 244,
+  "greenhouse:netlify": 3,
+  "greenhouse:mozilla": 119,
+  "greenhouse:gitlab": 243,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 418,
-  "greenhouse:elastic": 297,
+  "greenhouse:okx": 420,
+  "greenhouse:elastic": 294,
   "greenhouse:labelbox": 14,
   "ashby:supabase": 76,
-  "ashby:posthog": 6,
+  "ashby:posthog": 7,
   "ashby:railway": 7,
-  "ashby:oyster": 15,
+  "ashby:oyster": 14,
   "ashby:zapier": 1,
   "ashby:clerk": 1,
   "ashby:braintrust": 41
  },
- "rejected_count": 3547,
+ "rejected_count": 3460,
  "jobs": [
+  {
+   "id": "himalayas-https://himalayas.app/companies/tenna/jobs/full-stack-software-engineer",
+   "title": "Full Stack Software Engineer",
+   "company": "Tenna",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/tenna/jobs/full-stack-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31T08:05:32+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 68,
+   "h_score": 68,
+   "skills_hit": [
+    "Python",
+    "Node.js",
+    "Backend",
+    "AWS",
+    "Full stack",
+    "Docker"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-founding-engineer-product-london-41414",
+   "title": "Founding Engineer (Product)",
+   "company": "Riplo",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31T00:40:15+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 66,
+   "h_score": 66,
+   "skills_hit": [
+    "TypeScript",
+    "PostgreSQL",
+    "AWS",
+    "RAG",
+    "Evals",
+    "Agents",
+    "Terraform",
+    "Redis",
+    "React",
+    "Next.js"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-product-engineer-london-156697",
+   "title": "Product Engineer",
+   "company": "Stratos",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/product-engineer-london-156697",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30T15:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 50,
+   "h_score": 50,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "LLM",
+    "React"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-forward-deployed-engineer-london-228830",
+   "title": "Forward Deployed Engineer",
+   "company": "Stratos",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30T15:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 46,
+   "h_score": 46,
+   "skills_hit": [
+    "Python",
+    "TypeScript",
+    "Agents"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12",
    "title": "Senior Backend Developer (Python)",
@@ -41,8 +140,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 56,
-   "h_score": 56,
+   "score": 46,
+   "h_score": 46,
    "skills_hit": [
     "Python",
     "PostgreSQL",
@@ -58,88 +157,7 @@
     "asks 5+ yrs"
    ],
    "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "jobicy-173348",
-   "title": "Senior Backend Engineer",
-   "company": "Monzo",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-30T04:23:12+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 54,
-   "h_score": 54,
-   "skills_hit": [
-    "Backend",
-    "AWS",
-    "Payments",
-    "Docker",
-    "Kubernetes",
-    "React",
-    "Queues"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-founding-engineer-london-160822",
-   "title": "Founding Engineer",
-   "company": "True Talent Solutions Partners",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
-   "source": "Arbeitnow",
-   "posted": "2026-12-28T21:40:15+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 46,
-   "h_score": 46,
-   "skills_hit": [
-    "Python",
-    "Backend",
-    "AWS",
-    "Agents",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/tenna/jobs/senior-full-stack-software-engineer",
-   "title": "Senior Full Stack Software Engineer",
-   "company": "Tenna",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/tenna/jobs/senior-full-stack-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30T08:30:39+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 40,
-   "h_score": 40,
-   "skills_hit": [
-    "Python",
-    "Node.js",
-    "Backend",
-    "AWS",
-    "Full stack",
-    "Docker"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 6+ yrs"
-   ],
-   "llm": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hn-50759755",
@@ -165,33 +183,6 @@
    "penalties": [],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/cdk-global/jobs/sr-software-engineer",
-   "title": "Sr. Software Engineer",
-   "company": "CDK Global",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/cdk-global/jobs/sr-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30T09:08:44+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 34,
-   "h_score": 34,
-   "skills_hit": [
-    "PostgreSQL",
-    "Backend",
-    "AWS",
-    "Full stack",
-    "React"
-   ],
-   "penalties": [
-    "senior title",
-    "asks 5+ yrs"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
@@ -249,6 +240,52 @@
    "is_new": false
   },
   {
+   "id": "jobicy-173786",
+   "title": "Golang Software Engineer, Commercial Systems",
+   "company": "Canonical",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+   "source": "Jobicy",
+   "posted": "2026-12-31T09:07:13+00:00",
+   "salary": "",
+   "path": "remote",
+   "visa": null,
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [
+    "Backend",
+    "Payments"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-research-engineer-product-london-408617",
+   "title": "Research Engineer, Product",
+   "company": "True Talent Solutions Partners",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-408617",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30T15:40:13+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [
+    "LLM",
+    "Evals"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "hn-50911461",
    "title": "Infrastructure / Platform Engineer",
    "company": "New Lantern",
@@ -298,66 +335,6 @@
    "is_new": false
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer",
-   "title": "ROBOTICS ENGINEER",
-   "company": "Xeratech Robotics",
-   "location": "Worldwide",
-   "url": "https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30T07:33:40+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 20,
-   "h_score": 20,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-thermal-engineer-reading-24946",
-   "title": "Thermal Engineer",
-   "company": "Neworbit",
-   "location": "Reading, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
-   "source": "Arbeitnow",
-   "posted": "2026-12-28T12:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 10,
-   "h_score": 10,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "arbeitnow-welding-engineer-bordeaux-37449",
-   "title": "Welding Engineer",
-   "company": "The Exploration Company",
-   "location": "Bordeaux",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27T21:40:20+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 10,
-   "h_score": 10,
-   "skills_hit": [],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
    "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
    "title": "Forward Deployed Engineer",
    "company": "Riverflex",
@@ -380,13 +357,13 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-tcs-and-eclss-certification-engineer-bordeaux-25183",
-   "title": "TCS and ECLSS Certification Engineer",
+   "id": "arbeitnow-welding-engineer-bordeaux-37449",
+   "title": "Welding Engineer",
    "company": "The Exploration Company",
    "location": "Bordeaux",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tcs-and-eclss-certification-engineer-bordeaux-25183",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
    "source": "Arbeitnow",
-   "posted": "2026-12-26T03:40:19+00:00",
+   "posted": "2026-12-27T21:40:20+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
@@ -394,7 +371,6 @@
    "h_score": 0,
    "skills_hit": [],
    "penalties": [
-    "asks 8+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
