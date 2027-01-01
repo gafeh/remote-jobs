@@ -1,129 +1,54 @@
 {
- "generated_at": "2026-12-31T12:54:07.530912+00:00",
+ "generated_at": "2027-01-01T13:26:37.368986+00:00",
  "stats": {
   "Remotive": 9,
   "RemoteOK": 100,
-  "WeWorkRemotely": 253,
+  "WeWorkRemotely": 230,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 35,
   "HN Who's Hiring": 403,
-  "Arbeitnow": 1388,
-  "greenhouse:canonical": 319,
+  "Arbeitnow": 1368,
+  "greenhouse:canonical": 320,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 3,
   "greenhouse:mozilla": 119,
-  "greenhouse:gitlab": 243,
+  "greenhouse:gitlab": 242,
   "greenhouse:consensys": 9,
-  "greenhouse:okx": 420,
-  "greenhouse:elastic": 294,
+  "greenhouse:okx": 421,
+  "greenhouse:elastic": 293,
   "greenhouse:labelbox": 14,
   "ashby:supabase": 76,
   "ashby:posthog": 7,
   "ashby:railway": 7,
   "ashby:oyster": 14,
   "ashby:zapier": 1,
-  "ashby:clerk": 1,
+  "ashby:clerk": 2,
   "ashby:braintrust": 41
  },
- "rejected_count": 3460,
+ "rejected_count": 3468,
  "jobs": [
   {
-   "id": "himalayas-https://himalayas.app/companies/tenna/jobs/full-stack-software-engineer",
-   "title": "Full Stack Software Engineer",
-   "company": "Tenna",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/tenna/jobs/full-stack-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-31T08:05:32+00:00",
+   "id": "arbeitnow-medior-software-engineer-amsterdam-225386",
+   "title": "Medior Software Engineer",
+   "company": "Spectral",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31T21:32:43+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 68,
-   "h_score": 68,
+   "score": 52,
+   "h_score": 52,
    "skills_hit": [
     "Python",
-    "Node.js",
-    "Backend",
-    "AWS",
-    "Full stack",
-    "Docker"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-founding-engineer-product-london-41414",
-   "title": "Founding Engineer (Product)",
-   "company": "Riplo",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31T00:40:15+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 66,
-   "h_score": 66,
-   "skills_hit": [
-    "TypeScript",
     "PostgreSQL",
-    "AWS",
-    "RAG",
-    "Evals",
-    "Agents",
-    "Terraform",
-    "Redis",
-    "React",
-    "Next.js"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-product-engineer-london-156697",
-   "title": "Product Engineer",
-   "company": "Stratos",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/product-engineer-london-156697",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30T15:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 50,
-   "h_score": 50,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "LLM",
-    "React"
-   ],
-   "penalties": [],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-forward-deployed-engineer-london-228830",
-   "title": "Forward Deployed Engineer",
-   "company": "Stratos",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30T15:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 46,
-   "h_score": 46,
-   "skills_hit": [
-    "Python",
-    "TypeScript",
-    "Agents"
+    "Backend",
+    "Docker",
+    "Kubernetes"
    ],
    "penalties": [],
    "llm": null,
@@ -158,6 +83,32 @@
    ],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-team-lead-software-engineering-amsterdam-178025",
+   "title": "Team Lead Software Engineering",
+   "company": "Spectral",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31T21:32:43+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 44,
+   "h_score": 44,
+   "skills_hit": [
+    "Python",
+    "PostgreSQL",
+    "Backend",
+    "Docker",
+    "Kubernetes"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "hn-50759755",
@@ -240,52 +191,6 @@
    "is_new": false
   },
   {
-   "id": "jobicy-173786",
-   "title": "Golang Software Engineer, Commercial Systems",
-   "company": "Canonical",
-   "location": "EMEA",
-   "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
-   "source": "Jobicy",
-   "posted": "2026-12-31T09:07:13+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 30,
-   "h_score": 30,
-   "skills_hit": [
-    "Backend",
-    "Payments"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
-   "id": "arbeitnow-research-engineer-product-london-408617",
-   "title": "Research Engineer, Product",
-   "company": "True Talent Solutions Partners",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-408617",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30T15:40:13+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 30,
-   "h_score": 30,
-   "skills_hit": [
-    "LLM",
-    "Evals"
-   ],
-   "penalties": [
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": true
-  },
-  {
    "id": "hn-50911461",
    "title": "Infrastructure / Platform Engineer",
    "company": "New Lantern",
@@ -335,42 +240,46 @@
    "is_new": false
   },
   {
-   "id": "arbeitnow-forward-deployed-engineer-amsterdam-210650",
-   "title": "Forward Deployed Engineer",
-   "company": "Riverflex",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/riverflex/forward-deployed-engineer-amsterdam-210650",
+   "id": "arbeitnow-senior-forward-deployed-engineer-london-367187",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Stratos",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/senior-forward-deployed-engineer-london-367187",
    "source": "Arbeitnow",
-   "posted": "2026-12-25T00:31:32+00:00",
+   "posted": "2027-01-01T12:40:13+00:00",
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 4,
-   "h_score": 4,
+   "score": 24,
+   "h_score": 24,
    "skills_hit": [
-    "Evals"
+    "Python",
+    "TypeScript"
    ],
    "penalties": [
+    "senior title",
     "weak skill overlap"
    ],
    "llm": null,
-   "is_new": false
+   "is_new": true
   },
   {
-   "id": "arbeitnow-welding-engineer-bordeaux-37449",
-   "title": "Welding Engineer",
-   "company": "The Exploration Company",
-   "location": "Bordeaux",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27T21:40:20+00:00",
+   "id": "himalayas-https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware",
+   "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+   "company": "micro1",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01T13:00:03+00:00",
    "salary": "",
-   "path": "visa",
-   "visa": "yes",
+   "path": "remote",
+   "visa": null,
    "score": 0,
    "h_score": 0,
    "skills_hit": [],
    "penalties": [
+    "senior title",
+    "asks 8+ yrs",
     "weak skill overlap"
    ],
    "llm": null,
@@ -394,29 +303,6 @@
    ],
    "penalties": [
     "senior title",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
-  },
-  {
-   "id": "gh-canonical-8456286",
-   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-   "company": "canonical",
-   "location": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
-   "source": "Greenhouse:canonical",
-   "posted": "2026-12-18T08:07:35-05:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [
-    "Python",
-    "Kubernetes"
-   ],
-   "penalties": [
     "weak skill overlap"
    ],
    "llm": null,
