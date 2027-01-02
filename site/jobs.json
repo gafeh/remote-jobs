@@ -1,21 +1,21 @@
 {
- "generated_at": "2027-01-01T13:26:37.368986+00:00",
+ "generated_at": "2027-01-02T11:58:23.505156+00:00",
  "stats": {
   "Remotive": 9,
   "RemoteOK": 100,
-  "WeWorkRemotely": 230,
+  "WeWorkRemotely": 212,
   "Himalayas": 300,
   "Jobicy": 100,
   "WorkingNomads": 35,
   "HN Who's Hiring": 403,
-  "Arbeitnow": 1368,
+  "Arbeitnow": 1356,
   "greenhouse:canonical": 320,
   "greenhouse:automatticcareers": "error: HTTPError",
   "greenhouse:wikimedia": 17,
   "greenhouse:sourcegraph91": 8,
   "greenhouse:netlify": 3,
   "greenhouse:mozilla": 119,
-  "greenhouse:gitlab": 242,
+  "greenhouse:gitlab": 240,
   "greenhouse:consensys": 9,
   "greenhouse:okx": 421,
   "greenhouse:elastic": 293,
@@ -28,8 +28,34 @@
   "ashby:clerk": 2,
   "ashby:braintrust": 41
  },
- "rejected_count": 3468,
+ "rejected_count": 3452,
  "jobs": [
+  {
+   "id": "arbeitnow-backend-engineer-iii-190210",
+   "title": "Backend Engineer III",
+   "company": "Monzo",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/backend-engineer-iii-190210",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01T15:55:22+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 62,
+   "h_score": 62,
+   "skills_hit": [
+    "Backend",
+    "AWS",
+    "Payments",
+    "Docker",
+    "Kubernetes",
+    "React",
+    "Queues"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
   {
    "id": "arbeitnow-medior-software-engineer-amsterdam-225386",
    "title": "Medior Software Engineer",
@@ -41,14 +67,36 @@
    "salary": "",
    "path": "visa",
    "visa": "yes",
-   "score": 52,
-   "h_score": 52,
+   "score": 42,
+   "h_score": 42,
    "skills_hit": [
     "Python",
     "PostgreSQL",
     "Backend",
     "Docker",
     "Kubernetes"
+   ],
+   "penalties": [],
+   "llm": null,
+   "is_new": true
+  },
+  {
+   "id": "arbeitnow-cloud-engineer-bordeaux-7385",
+   "title": "Cloud Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cloud-engineer-bordeaux-7385",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02T06:40:17+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 38,
+   "h_score": 38,
+   "skills_hit": [
+    "AWS",
+    "Kubernetes",
+    "Terraform"
    ],
    "penalties": [],
    "llm": null,
@@ -65,8 +113,8 @@
    "salary": "",
    "path": "remote",
    "visa": null,
-   "score": 46,
-   "h_score": 46,
+   "score": 36,
+   "h_score": 36,
    "skills_hit": [
     "Python",
     "PostgreSQL",
@@ -83,32 +131,6 @@
    ],
    "llm": null,
    "is_new": false
-  },
-  {
-   "id": "arbeitnow-team-lead-software-engineering-amsterdam-178025",
-   "title": "Team Lead Software Engineering",
-   "company": "Spectral",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31T21:32:43+00:00",
-   "salary": "",
-   "path": "visa",
-   "visa": "yes",
-   "score": 44,
-   "h_score": 44,
-   "skills_hit": [
-    "Python",
-    "PostgreSQL",
-    "Backend",
-    "Docker",
-    "Kubernetes"
-   ],
-   "penalties": [
-    "senior title"
-   ],
-   "llm": null,
-   "is_new": true
   },
   {
    "id": "hn-50759755",
@@ -134,6 +156,32 @@
    "penalties": [],
    "llm": null,
    "is_new": false
+  },
+  {
+   "id": "arbeitnow-team-lead-software-engineering-amsterdam-178025",
+   "title": "Team Lead Software Engineering",
+   "company": "Spectral",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31T21:32:43+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 34,
+   "h_score": 34,
+   "skills_hit": [
+    "Python",
+    "PostgreSQL",
+    "Backend",
+    "Docker",
+    "Kubernetes"
+   ],
+   "penalties": [
+    "senior title"
+   ],
+   "llm": null,
+   "is_new": true
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
@@ -191,6 +239,29 @@
    "is_new": false
   },
   {
+   "id": "himalayas-https://himalayas.app/companies/clera/jobs/founding-engineer-2543134896",
+   "title": "Founding Engineer",
+   "company": "Clera",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/clera/jobs/founding-engineer-2543134896?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-02T00:54:44+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 30,
+   "h_score": 30,
+   "skills_hit": [
+    "Backend",
+    "Full stack"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "hn-50911461",
    "title": "Infrastructure / Platform Engineer",
    "company": "New Lantern",
@@ -240,6 +311,28 @@
    "is_new": false
   },
   {
+   "id": "arbeitnow-combustion-engineer-bordeaux-305259",
+   "title": "Combustion Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/combustion-engineer-bordeaux-305259",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02T06:40:17+00:00",
+   "salary": "",
+   "path": "visa",
+   "visa": "yes",
+   "score": 26,
+   "h_score": 26,
+   "skills_hit": [
+    "Python"
+   ],
+   "penalties": [
+    "weak skill overlap"
+   ],
+   "llm": null,
+   "is_new": true
+  },
+  {
    "id": "arbeitnow-senior-forward-deployed-engineer-london-367187",
    "title": "Senior Forward Deployed Engineer",
    "company": "Stratos",
@@ -262,28 +355,6 @@
    ],
    "llm": null,
    "is_new": true
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware",
-   "title": "Senior Mechanical Design Engineer - Consumer Hardware",
-   "company": "micro1",
-   "location": "Worldwide",
-   "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2027-01-01T13:00:03+00:00",
-   "salary": "",
-   "path": "remote",
-   "visa": null,
-   "score": 0,
-   "h_score": 0,
-   "skills_hit": [],
-   "penalties": [
-    "senior title",
-    "asks 8+ yrs",
-    "weak skill overlap"
-   ],
-   "llm": null,
-   "is_new": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
